@@ -1,0 +1,9 @@
+run = "npm start"
+
+language = "nodejs"
+
+[env]
+NODE_ENV = "production"
+
+[packager]
+packageManager = "npm"
